@@ -1,0 +1,15 @@
+name: l10n
+description: A brick to add l10n support to flutter projects.
+repository: https://github.com/xvadim/mason_brick_l10n
+
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.2
+
+vars:
+  locales:
+    type: list
+    description: Additional locales
+    prompt: "Enter coma separated additional locales:"
+    separator: ","
